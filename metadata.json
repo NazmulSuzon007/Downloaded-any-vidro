@@ -1,0 +1,6 @@
+{
+  "name": "PersonalDownloader",
+  "description": "Personal offline yt-dlp + FFmpeg media downloader with a FIFO queue, active/queued cancellation, cookie support, share intent handling, and live foreground notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

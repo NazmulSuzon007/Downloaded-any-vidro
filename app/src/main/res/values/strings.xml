@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PersonalDownloader</string>
+    <string name="subtitle_engine">yt-dlp • FFmpeg • MP4</string>
+    <string name="action_update_ytdlp">Update yt-dlp</string>
+    <string name="action_updating">Updating…</string>
+    <string name="label_video_url">Media URL</string>
+    <string name="placeholder_video_url">https://… paste or share a link</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="label_quality">Quality</string>
+    <string name="action_add_to_queue">Add to Queue</string>
+    <string name="label_cookie_session">Session Cookies</string>
+    <string name="label_use_cookie">Use Cookie</string>
+    <string name="action_import_cookie">Import cookies.txt</string>
+    <string name="action_clear_cookie">Remove</string>
+    <string name="status_cookie_none">No cookie file imported</string>
+    <string name="label_queue">Download Queue</string>
+    <string name="action_clear_finished">Clear Finished</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_retry">Retry</string>
+    <string name="empty_queue_title">Queue is empty</string>
+    <string name="empty_queue_subtitle">Paste a link or share from your browser to queue offline MP4 downloads in Download/PersonalDL.</string>
+    <string name="output_path_hint">Output: /storage/emulated/0/Download/PersonalDL  •  --no-playlist</string>
+    <string name="notif_channel_name">Media Downloads</string>
+    <string name="notif_channel_desc">Live progress and cancellation controls for queued offline downloads.</string>
+    <string name="notif_action_cancel">Cancel</string>
+    <string name="cd_clear_url">Clear URL input</string>
+    <string name="cd_paste_url">Paste URL from clipboard</string>
+    <string name="cd_cancel_active">Cancel active download</string>
+    <string name="cd_cancel_queued">Cancel queued item</string>
+    <string name="cd_remove_item">Remove finished item</string>
+    <string name="cd_retry_item">Re-queue item</string>
+    <string name="cd_app_logo">PersonalDownloader icon</string>
+    <string name="cd_cookie_status">Session cookie status icon</string>
+    <string name="cd_output_folder">Download output folder</string>
+</resources>
